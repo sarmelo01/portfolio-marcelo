@@ -26,9 +26,9 @@ const experiencia = [
     note: "Suporte e sucesso de clientes B2B: SLAs, KPIs e melhoria de processos.",
   },
   {
-    role: "Analista de Suporte Técnico B2B — Hiper Simples",
-    period: "Dez 2024 – Mar 2025",
-    note: "Suporte técnico em software de gestão pra clientes empresariais.",
+    role: "Venda própria de doces — Autônomo",
+    period: "2024",
+    note: "Venda direta e iniciativa pra gerar renda por conta própria.",
   },
 ]
 
