@@ -17,14 +17,6 @@ export function Footer() {
           </Link>
 
           <Link
-            href="https://www.linkedin.com/in/marcelo-fuhr-86111a353/"
-            target="_blank"
-            className="transition hover:text-white"
-          >
-            LinkedIn
-          </Link>
-
-          <Link
             href="https://github.com/sarmelo01"
             target="_blank"
             className="transition hover:text-white"

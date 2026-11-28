@@ -4,19 +4,21 @@ import { Footer } from "@/components/layout/Footer"
 import { Navbar } from "@/components/layout/Navbar"
 
 const coreSkills = [
-  "High-converting landing pages",
+  "Paid traffic on native ad networks",
+  "High-converting landing pages & advertorials",
   "Direct-response copywriting (AI-assisted)",
   "Product imagery & video with AI",
   "Mobile-first, CRO / A-B mindset",
+  "Tracking & attribution (RedTrack)",
   "React, Next.js, TypeScript, Tailwind",
   "Automation & tooling (Node, serverless)",
 ]
 
 const experience = [
   {
-    role: "Conversion Pages & AI Creative — Independent",
-    period: "Current",
-    note: "High-converting pages, AI copy & creatives, and the automation around them.",
+    role: "Traffic Manager — Grupo P7",
+    period: "2026 – Present",
+    note: "Paid traffic plus the high-converting pages behind it; copy and product creatives with AI.",
   },
   {
     role: "Customer Success Supervisor / B2B Support — Track Land",
@@ -46,10 +48,10 @@ export default function CurriculoPage() {
             Marcelo Fuhr
           </h1>
           <p className="mt-4 text-base leading-7 text-slate-400 max-w-2xl">
-            Conversion &amp; AI builder. I build high-converting landing pages,
-            write direct-response copy with AI, and generate product imagery and
-            video creatives — then test everything on mobile. 19, Computer
-            Science, Campo Grande/MS. Available remote. Advanced English.
+            Direct-response traffic manager at Grupo P7. I run paid traffic and
+            build the pages behind it — I write the copy, make the product
+            creatives with AI, and keep the tracking clean. 19, Campo Grande/MS.
+            Remote. Advanced English.
           </p>
         </div>
 
@@ -125,19 +127,6 @@ export default function CurriculoPage() {
                 <p className="text-sm text-slate-400 mt-0.5">+55 67 99136-9906</p>
               </div>
               <span className="text-emerald-300 text-xl transition group-hover:translate-x-1 duration-200">→</span>
-            </Link>
-
-            {/* LinkedIn */}
-            <Link
-              href="https://www.linkedin.com/in/marcelo-fuhr-86111a353/"
-              target="_blank"
-              className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-4 transition hover:border-indigo-400/30 hover:bg-indigo-500/10 hover:scale-[1.02] active:scale-[0.98] duration-200 group"
-            >
-              <div>
-                <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">LinkedIn</p>
-                <p className="text-sm font-medium text-indigo-300">marcelo-fuhr-86111a353</p>
-              </div>
-              <span className="text-slate-500 text-sm transition group-hover:translate-x-1 group-hover:text-indigo-300 duration-200">→</span>
             </Link>
 
             {/* GitHub */}

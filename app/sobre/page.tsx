@@ -4,7 +4,7 @@ import { Navbar } from "@/components/layout/Navbar"
 import { SectionTitle } from "@/components/shared/SectionTitle"
 
 const techStack = [
-  { category: "Conversion", items: ["Landing pages", "Direct-response copy", "CRO / A-B testing", "Mobile-first"] },
+  { category: "Traffic & Conversion", items: ["Paid traffic (native)", "Landing pages", "Direct-response copy", "Tracking / RedTrack"] },
   { category: "AI", items: ["Claude / LLMs", "AI image & video", "AI-assisted code"] },
   { category: "E-commerce", items: ["Shopify (learning)", "Product pages", "Offers & funnels"] },
   { category: "Dev", items: ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"] },
@@ -14,22 +14,22 @@ const blocos = [
   {
     titulo: "What drives me",
     texto:
-      "I like turning attention into results. Not just writing code or copy — understanding the offer, the visitor and the funnel, and building the page that actually sells. That mindset came before any line of code.",
+      "I care about the offer, not just the code — who's reading, what they want, where they drop off, and the page that makes them buy. I thought this way before I wrote a line of code.",
   },
   {
     titulo: "How I work",
     texto:
-      "I use AI every day as a real tool — to draft and sharpen copy, generate product imagery, and move fast on code. I ship, test on mobile, and iterate instead of waiting for things to be perfect.",
+      "AI is a daily tool — drafting copy, generating product imagery, writing code faster. I put the page live, test it on a phone, and fix what the numbers show.",
   },
   {
-    titulo: "Where the initiative comes from",
+    titulo: "Where it comes from",
     texto:
-      "In 2024 I sold candy on my own — direct approach, no safety net, no fixed salary. Simple, but it is where I confirmed I can get moving on my own, without waiting to be told.",
+      "In 2024 I sold candy on my own — direct sales, no salary, no fallback. Small, but it's where I learned to start something and keep it running without being told.",
   },
   {
     titulo: "Now",
     texto:
-      "I build high-converting pages and AI creatives, run the automation around them, and I am going deeper into structured, legit e-commerce. I am in my 2nd year of Computer Science and I want to grow fast with a team building something that matters.",
+      "I'm a traffic manager at Grupo P7, direct response — running the traffic and building the pages, copy and creatives behind it. I'm going deeper into structured e-commerce, with a team that lives or dies by its numbers.",
   },
 ]
 
@@ -41,8 +41,8 @@ export default function SobrePage() {
       <section className="mx-auto max-w-6xl flex-1 px-6 py-20 sm:py-28">
         <SectionTitle
           label="About"
-          title="Who is Marcelo Fuhr"
-          description="19, Campo Grande/MS — available remote. Advanced English. I learned by doing, shipped real things, and I am here to build pages that convert."
+          title="About me"
+          description="19, Campo Grande/MS, remote. I put real work in front of real traffic — and I build the pages that make people buy."
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.3fr_0.7fr]">

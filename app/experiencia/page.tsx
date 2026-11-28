@@ -18,7 +18,7 @@ export default function ExperienciaPage() {
 
         <div className="mt-12 space-y-6">
           {experiences.map((experience) => {
-            const isConversion = experience.type === "Conversion & AI"
+            const isConversion = experience.type === "Direct Response"
             const isEntrepreneurial = experience.type === "Entrepreneurial"
 
             const borderClass = isConversion

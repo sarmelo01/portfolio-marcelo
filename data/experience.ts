@@ -10,17 +10,17 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    role: "Conversion Pages & AI Creative — Independent",
-    company: "Self-directed",
-    period: "Current",
-    type: "Conversion & AI",
+    role: "Traffic Manager",
+    company: "Grupo P7",
+    period: "2026 – Present",
+    type: "Direct Response",
     description:
-      "Day-to-day work building high-converting landing pages and advertorials, writing direct-response copy with AI, and generating product imagery and video creatives with AI — then iterating fast and testing everything on mobile. I also build the automation and tooling around it.",
+      "I run paid traffic and build the pages behind it. I launch, scale and optimize campaigns on native ad networks, build the landing pages and advertorials they point to, write the copy, produce the product creatives with AI, and keep the tracking and attribution clean.",
     highlights: [
-      "High-converting landing pages and advertorials",
-      "Direct-response copy drafted and refined with AI",
-      "Product imagery and video creatives generated with AI",
-      "Mobile-first, ship-fast, test-and-iterate workflow",
+      "Paid traffic on native ad networks — setup, scaling, optimization",
+      "Landing pages and advertorials built to convert cold traffic",
+      "Conversion copy and product creatives produced with AI",
+      "Tracking and attribution (RedTrack); QA of internal tools",
     ],
   },
   {
