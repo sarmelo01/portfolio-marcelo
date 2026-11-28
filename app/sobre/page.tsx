@@ -24,7 +24,7 @@ const blocos = [
   {
     titulo: "Inglês",
     texto:
-      "Inglês avançado — leio, escrevo e acompanho cursos e materiais técnicos em inglês sem travar. Boa parte do que eu estudo de marketing e de código vem direto de fora.",
+      "Inglês avançado na leitura e na escrita — acompanho cursos, docs e material técnico sem travar, e entendo bem quando ouço. Conversação eu ainda tô afiando, mas evoluo rápido. Boa parte do que eu estudo de marketing e de código vem direto de fora.",
   },
   {
     titulo: "De onde vem",

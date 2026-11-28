@@ -4,14 +4,14 @@ import { Footer } from "@/components/layout/Footer"
 import { Navbar } from "@/components/layout/Navbar"
 
 const coreSkills = [
-  "Tráfego pago em redes nativas",
   "Landing pages e advertoriais de alta conversão",
   "Copy de resposta direta (com apoio de IA)",
   "Imagem e vídeo de produto com IA",
   "Mobile-first, mentalidade de CRO / teste A/B",
+  "Tráfego pago em redes nativas",
   "Tracking e atribuição (RedTrack)",
   "React, Next.js, TypeScript, Tailwind",
-  "Inglês avançado (leitura, escrita e cursos)",
+  "Inglês — leitura/escrita avançadas, conversação intermediária",
 ]
 
 const experiencia = [
@@ -48,10 +48,11 @@ export default function CurriculoPage() {
             Marcelo Fuhr
           </h1>
           <p className="mt-4 text-base leading-7 text-slate-400 max-w-2xl">
-            Gestor de tráfego de resposta direta no Grupo P7. Rodo o tráfego pago
-            e construo as páginas por trás dele — escrevo a copy, faço os
-            criativos de produto com IA e mantenho o tracking em ordem. 19 anos,
-            Campo Grande/MS. Remoto. Inglês avançado.
+            Eu construo páginas de alta conversão — landing pages e advertoriais
+            — escrevo a copy e faço os criativos de produto com IA. E rodo o
+            tráfego pago por trás, então eu provo a página contra tráfego real
+            (resposta direta, Grupo P7). 19 anos, Campo Grande/MS. Remoto. Inglês
+            avançado na leitura e escrita.
           </p>
         </div>
 

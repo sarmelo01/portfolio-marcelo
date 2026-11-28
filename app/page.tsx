@@ -6,12 +6,13 @@ import { Navbar } from "@/components/layout/Navbar"
 
 const featuredProjects = [
   {
-    name: "Ad-Ops Scheduler",
+    name: "Página de Venda — exemplo ao vivo",
     description:
-      "Ferramenta serverless que eu construí pra executar sozinha mudanças de campanha em várias redes, no horário certo — fail-closed, porque mexe em verba de anúncio real.",
-    href: "/projetos",
-    status: "Em produção",
-    detail: "Cloudflare · Durable Objects · 250+ testes",
+      "Montei uma landing de venda do zero pra mostrar na prática: copy de conversão, oferta, prova e garantia, com produto fictício e testada no celular.",
+    href: "/exemplo",
+    status: "Ao vivo",
+    detail: "Página de conversão · copy + oferta",
+    cta: "Ver a página →",
   },
   {
     name: "3D Property Video Generator",
@@ -20,10 +21,11 @@ const featuredProjects = [
     href: "/projetos",
     status: "Serviço no ar",
     detail: "Vídeo com IA · imagem de produto",
+    cta: "Ver projetos →",
   },
 ]
 
-const facts = ["Grupo P7", "Resposta direta", "Remoto", "Inglês avançado"]
+const facts = ["Grupo P7", "Resposta direta", "Remoto", "Inglês (leitura/escrita)"]
 
 const skills = [
   "Páginas de alta conversão",
@@ -63,7 +65,8 @@ export default function Home() {
               Gestor de tráfego de resposta direta no Grupo P7. Eu construo as
               landing pages e os advertoriais, escrevo cada palavra e faço os
               criativos de produto com IA — testando no celular, onde a venda
-              acontece. 19 anos, Campo Grande/MS, remoto. Inglês avançado.
+              acontece. 19 anos, Campo Grande/MS, remoto. Inglês avançado na
+              leitura e escrita.
             </p>
 
             {/* fatos */}
@@ -81,10 +84,10 @@ export default function Home() {
             {/* botões */}
             <div className="mt-8 flex flex-col gap-2 sm:flex-row sm:gap-3">
               <Link
-                href="/projetos"
+                href="/exemplo"
                 className="inline-flex items-center justify-center rounded-lg bg-indigo-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-indigo-400"
               >
-                Ver projetos
+                Ver uma página minha
               </Link>
               <Link
                 href="/curriculo"
@@ -142,9 +145,9 @@ export default function Home() {
             </h2>
             <p className="mt-4 leading-7 text-slate-400">
               As páginas de conversão que eu faço no dia a dia são da empresa,
-              então ficam privadas. O que está aqui é meu — as ferramentas e a
-              automação por trás do tráfego, e o pipeline de vídeo de produto que
-              eu construí e vendo. Mostra como eu penso e como eu entrego.
+              então ficam privadas — por isso montei uma de exemplo, do zero, pra
+              você ver na prática. Fora ela, as ferramentas e a automação por trás
+              do tráfego e o pipeline de vídeo de produto que eu construí e vendo.
             </p>
           </div>
 
@@ -168,7 +171,7 @@ export default function Home() {
                     </p>
                   </div>
                   <span className="text-sm font-medium text-indigo-200 transition group-hover:translate-x-1">
-                    Ver projetos →
+                    {project.cta}
                   </span>
                 </div>
                 <p className="mt-5 max-w-3xl leading-7 text-slate-400">

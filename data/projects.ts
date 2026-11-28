@@ -14,6 +14,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Página de Venda — exemplo ao vivo",
+    slug: "exemplo",
+    shortDescription:
+      "Uma landing de venda de verdade que eu montei pra mostrar na prática — copy de conversão, oferta, prova social e garantia, com produto fictício e testada no celular.",
+    description:
+      "Montei do zero pra provar o que eu faço: estrutura de página de alta conversão (dor, virada, benefício, oferta, garantia, FAQ), copy escrita por mim e layout mobile-first. Produto fictício, sem venda real.",
+    status: "Ao vivo",
+    type: "Página de conversão",
+    technologies: ["Copy de conversão", "Next.js", "Tailwind", "Mobile-first"],
+    highlights: [
+      "Estrutura de resposta direta (dor → oferta → garantia)",
+      "Copy escrita por mim",
+      "Oferta com kits e ancoragem de preço",
+      "Mobile-first, testada no celular",
+    ],
+    liveUrl: "/exemplo",
+  },
+  {
     title: "Ad-Ops Scheduler",
     slug: "ad-ops-scheduler",
     shortDescription:

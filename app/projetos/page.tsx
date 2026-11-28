@@ -10,6 +10,10 @@ import { projects } from "@/data/projects"
 const DETAIL_SLUGS = new Set<string>()
 
 const projectAccents: Record<string, { gradient: string; initials: string }> = {
+  exemplo: {
+    gradient: "from-emerald-500/20 via-green-500/10 to-transparent",
+    initials: "LP",
+  },
   "ad-ops-scheduler": {
     gradient: "from-indigo-500/20 via-blue-500/10 to-transparent",
     initials: "AO",
