@@ -4,31 +4,31 @@ import { Footer } from "@/components/layout/Footer"
 import { Navbar } from "@/components/layout/Navbar"
 
 const coreSkills = [
-  "Paid traffic on native ad networks",
-  "High-converting landing pages & advertorials",
-  "Direct-response copywriting (AI-assisted)",
-  "Product imagery & video with AI",
-  "Mobile-first, CRO / A-B mindset",
-  "Tracking & attribution (RedTrack)",
+  "Tráfego pago em redes nativas",
+  "Landing pages e advertoriais de alta conversão",
+  "Copy de resposta direta (com apoio de IA)",
+  "Imagem e vídeo de produto com IA",
+  "Mobile-first, mentalidade de CRO / teste A/B",
+  "Tracking e atribuição (RedTrack)",
   "React, Next.js, TypeScript, Tailwind",
-  "Automation & tooling (Node, serverless)",
+  "Inglês avançado (leitura, escrita e cursos)",
 ]
 
-const experience = [
+const experiencia = [
   {
-    role: "Traffic Manager — Grupo P7",
-    period: "2026 – Present",
-    note: "Paid traffic plus the high-converting pages behind it; copy and product creatives with AI.",
+    role: "Gestor de Tráfego — Grupo P7",
+    period: "2026 – Presente",
+    note: "Tráfego pago e as páginas de alta conversão por trás dele; copy e criativos de produto com IA.",
   },
   {
-    role: "Customer Success Supervisor / B2B Support — Track Land",
-    period: "May 2025 – Mar 2026",
-    note: "B2B support & success: SLAs, KPIs, process improvement.",
+    role: "Supervisor de Customer Success / Suporte B2B — Track Land",
+    period: "Mai 2025 – Mar 2026",
+    note: "Suporte e sucesso de clientes B2B: SLAs, KPIs e melhoria de processos.",
   },
   {
-    role: "B2B Technical Support Analyst — Hiper Simples",
-    period: "Dec 2024 – Mar 2025",
-    note: "Technical support on management software for business clients.",
+    role: "Analista de Suporte Técnico B2B — Hiper Simples",
+    period: "Dez 2024 – Mar 2025",
+    note: "Suporte técnico em software de gestão pra clientes empresariais.",
   },
 ]
 
@@ -39,31 +39,31 @@ export default function CurriculoPage() {
 
       <section className="mx-auto max-w-6xl w-full flex-1 px-6 py-20 sm:py-28">
 
-        {/* Header */}
+        {/* Cabeçalho */}
         <div className="mb-12">
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-indigo-300 mb-3">
-            Resume
+            Currículo
           </p>
           <h1 className="font-display text-3xl font-bold text-white sm:text-4xl lg:text-5xl leading-tight">
             Marcelo Fuhr
           </h1>
           <p className="mt-4 text-base leading-7 text-slate-400 max-w-2xl">
-            Direct-response traffic manager at Grupo P7. I run paid traffic and
-            build the pages behind it — I write the copy, make the product
-            creatives with AI, and keep the tracking clean. 19, Campo Grande/MS.
-            Remote. Advanced English.
+            Gestor de tráfego de resposta direta no Grupo P7. Rodo o tráfego pago
+            e construo as páginas por trás dele — escrevo a copy, faço os
+            criativos de produto com IA e mantenho o tracking em ordem. 19 anos,
+            Campo Grande/MS. Remoto. Inglês avançado.
           </p>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
 
-          {/* LEFT COLUMN */}
+          {/* ESQUERDA */}
           <div className="flex flex-col gap-6">
 
-            {/* Core skills */}
+            {/* Skills */}
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-4">
-                Core skills
+                Principais competências
               </p>
               <div className="grid gap-3 sm:grid-cols-2">
                 {coreSkills.map((skill) => (
@@ -75,13 +75,13 @@ export default function CurriculoPage() {
               </div>
             </div>
 
-            {/* Selected experience */}
+            {/* Experiência */}
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-4">
-                Selected experience
+                Experiência em destaque
               </p>
               <div className="flex flex-col gap-4">
-                {experience.map((item) => (
+                {experiencia.map((item) => (
                   <div key={item.role}>
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <p className="text-sm font-semibold text-white">{item.role}</p>
@@ -95,22 +95,22 @@ export default function CurriculoPage() {
                 href="/experiencia"
                 className="mt-5 inline-flex text-sm font-medium text-indigo-300 transition hover:text-indigo-200"
               >
-                Full experience →
+                Experiência completa →
               </Link>
             </div>
 
-            {/* Education */}
+            {/* Formação */}
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-5">
               <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-3">
-                Education
+                Formação
               </p>
-              <p className="text-sm font-semibold text-white">Computer Science — 2nd year</p>
-              <p className="mt-1 text-sm text-slate-400">Ongoing · Campo Grande/MS, Brazil</p>
+              <p className="text-sm font-semibold text-white">Ciência da Computação — 2º ano</p>
+              <p className="mt-1 text-sm text-slate-400">Em andamento · Campo Grande/MS</p>
             </div>
 
           </div>
 
-          {/* RIGHT COLUMN — contact */}
+          {/* DIREITA — contato */}
           <div className="flex flex-col gap-3">
 
             {/* WhatsApp */}
@@ -121,7 +121,7 @@ export default function CurriculoPage() {
             >
               <div>
                 <p className="text-xs font-semibold uppercase tracking-widest text-emerald-300 mb-1">
-                  Fastest reply
+                  Resposta mais rápida
                 </p>
                 <p className="text-lg font-semibold text-white">WhatsApp</p>
                 <p className="text-sm text-slate-400 mt-0.5">+55 67 99136-9906</p>
@@ -142,13 +142,13 @@ export default function CurriculoPage() {
               <span className="text-slate-500 text-sm transition group-hover:translate-x-1 group-hover:text-indigo-300 duration-200">→</span>
             </Link>
 
-            {/* Email */}
+            {/* E-mail */}
             <Link
               href="mailto:marcelofuhr.2023@gmail.com"
               className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-4 transition hover:border-indigo-400/30 hover:bg-indigo-500/10 hover:scale-[1.02] active:scale-[0.98] duration-200 group"
             >
               <div>
-                <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Email</p>
+                <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">E-mail</p>
                 <p className="text-sm font-medium text-indigo-300 break-all">marcelofuhr.2023@gmail.com</p>
               </div>
               <span className="text-slate-500 text-sm transition group-hover:translate-x-1 group-hover:text-indigo-300 duration-200">→</span>

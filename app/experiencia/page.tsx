@@ -11,14 +11,14 @@ export default function ExperienciaPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-20 sm:py-28">
         <SectionTitle
-          label="Experience"
-          title="Where I've been"
-          description="I came up through sales, support and Customer Success before focusing on conversion and AI. That background is part of what sets me apart — I think about the customer, not just the page."
+          label="Experiência"
+          title="Por onde passei"
+          description="Vim de vendas, suporte e Customer Success antes de focar em tráfego e conversão. Essa bagagem é parte do que me diferencia — eu penso no cliente, não só na página."
         />
 
         <div className="mt-12 space-y-6">
           {experiences.map((experience) => {
-            const isConversion = experience.type === "Direct Response"
+            const isConversion = experience.type === "Resposta direta"
             const isEntrepreneurial = experience.type === "Entrepreneurial"
 
             const borderClass = isConversion

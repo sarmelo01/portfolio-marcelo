@@ -10,29 +10,28 @@ export default function ContatoPage() {
 
       <section className="mx-auto max-w-6xl w-full flex-1 px-6 py-20 sm:py-28">
 
-        {/* Desktop grid: 2 columns / mobile: 1 column */}
         <div className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 lg:items-start">
 
-          {/* LEFT COLUMN — title + context */}
+          {/* ESQUERDA — título + contexto */}
           <div className="lg:sticky lg:top-28">
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-indigo-300 mb-3">
-              Contact
+              Contato
             </p>
             <h1 className="font-display text-3xl font-bold text-white sm:text-4xl lg:text-5xl leading-tight">
-              Tell me what you&rsquo;re selling.{" "}
-              <span className="text-indigo-300">I&rsquo;ll show you the page that sells it.</span>
+              Me diz o que você vende.{" "}
+              <span className="text-indigo-300">Eu te mostro a página que vende isso.</span>
             </h1>
             <p className="mt-5 text-base leading-7 text-slate-400">
-              Open to roles, freelance and projects — conversion pages, AI
-              creatives, e-commerce, web. I&rsquo;d rather have a straight
-              conversation than a long, silent process.
+              Aberto a vagas, freelas e projetos — páginas de conversão,
+              criativos com IA, e-commerce e web. Prefiro uma conversa direta a
+              um processo longo e silencioso.
             </p>
           </div>
 
-          {/* RIGHT COLUMN — contact cards */}
+          {/* DIREITA — cards */}
           <div className="flex flex-col gap-3">
 
-            {/* WhatsApp — highlight */}
+            {/* WhatsApp — destaque */}
             <Link
               href="https://wa.me/5567991369906"
               target="_blank"
@@ -40,7 +39,7 @@ export default function ContatoPage() {
             >
               <div>
                 <p className="text-xs font-semibold uppercase tracking-widest text-emerald-300 mb-1">
-                  Fastest reply
+                  Resposta mais rápida
                 </p>
                 <p className="text-lg font-semibold text-white">WhatsApp</p>
                 <p className="text-sm text-slate-400 mt-0.5">+55 67 99136-9906</p>
@@ -48,13 +47,13 @@ export default function ContatoPage() {
               <span className="text-emerald-300 text-xl transition group-hover:translate-x-1 duration-200">→</span>
             </Link>
 
-            {/* Email */}
+            {/* E-mail */}
             <Link
               href="mailto:marcelofuhr.2023@gmail.com"
               className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-4 transition hover:border-indigo-400/30 hover:bg-indigo-500/10 hover:scale-[1.02] active:scale-[0.98] duration-200 group"
             >
               <div>
-                <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Email</p>
+                <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">E-mail</p>
                 <p className="text-sm font-medium text-indigo-300 break-all">marcelofuhr.2023@gmail.com</p>
               </div>
               <span className="text-slate-500 text-sm transition group-hover:translate-x-1 group-hover:text-indigo-300 duration-200">→</span>

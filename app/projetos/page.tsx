@@ -39,9 +39,9 @@ export default function ProjetosPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-20 sm:py-28">
         <SectionTitle
-          label="Projects"
-          title="What I've built"
-          description="Real things I shipped — the automation, AI and web work behind how I build pages that convert."
+          label="Projetos"
+          title="O que eu construí"
+          description="Coisas reais que eu entreguei — a automação, a IA e o trabalho web por trás de como eu construo página que converte."
         />
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
@@ -97,7 +97,7 @@ export default function ProjetosPage() {
                           href={`/projetos/${project.slug}`}
                           className="rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground transition hover:opacity-90"
                         >
-                          Details
+                          Detalhes
                         </Link>
                       )}
 
@@ -107,7 +107,7 @@ export default function ProjetosPage() {
                           target="_blank"
                           className="rounded-full border border-border px-5 py-2 text-sm font-medium text-foreground transition hover:border-primary/50 hover:bg-primary/10"
                         >
-                          View live
+                          Ver no ar
                         </Link>
                       )}
 
