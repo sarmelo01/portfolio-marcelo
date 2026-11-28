@@ -13,17 +13,18 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Marcelo Fuhr | Portfólio",
+  title: "Marcelo Fuhr | Conversion & AI Builder",
   description:
-    "Portfólio profissional de Marcelo Fuhr — estudante de Ciência da Computação focado em sistemas web, automações e soluções digitais.",
+    "Marcelo Fuhr — I build high-converting landing pages and AI-driven product creatives: conversion copy, product imagery, and the automation around it.",
   keywords: [
     "Marcelo Fuhr",
-    "portfólio",
-    "tecnologia",
-    "sistemas web",
-    "automações",
-    "suporte técnico",
-    "Campo Grande MS",
+    "conversion pages",
+    "landing pages",
+    "AI creatives",
+    "copywriting",
+    "Shopify",
+    "e-commerce",
+    "growth",
   ],
   authors: [{ name: "Marcelo Fuhr" }],
 };
@@ -34,7 +35,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" className="dark">
+    <html lang="en" className="dark">
       <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans`}>
         <div className="tech-grid" aria-hidden="true" />
         <div className="relative z-10">

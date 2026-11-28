@@ -4,32 +4,32 @@ import { Navbar } from "@/components/layout/Navbar"
 import { SectionTitle } from "@/components/shared/SectionTitle"
 
 const techStack = [
-  { category: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind CSS"] },
-  { category: "Backend", items: ["Node.js", "Express", "Supabase"] },
-  { category: "Banco de dados", items: ["PostgreSQL", "SQLite"] },
-  { category: "Ferramentas", items: ["Git", "GitHub", "Vercel", "VS Code"] },
+  { category: "Conversion", items: ["Landing pages", "Direct-response copy", "CRO / A-B testing", "Mobile-first"] },
+  { category: "AI", items: ["Claude / LLMs", "AI image & video", "AI-assisted code"] },
+  { category: "E-commerce", items: ["Shopify (learning)", "Product pages", "Offers & funnels"] },
+  { category: "Dev", items: ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"] },
 ]
 
 const blocos = [
   {
-    titulo: "O que me move",
+    titulo: "What drives me",
     texto:
-      "Quero usar tecnologia para resolver problemas reais — não só escrever código, mas entender o processo, identificar o gargalo e construir algo que funcione de verdade. Essa mentalidade veio antes de qualquer linha de código.",
+      "I like turning attention into results. Not just writing code or copy — understanding the offer, the visitor and the funnel, and building the page that actually sells. That mindset came before any line of code.",
   },
   {
-    titulo: "Como eu trabalho",
+    titulo: "How I work",
     texto:
-      "Aprendo fazendo. Já passei por suporte técnico, Customer Success e operação B2B. Esse histórico me ensinou a pensar no usuário final, entender o lado do cliente e não travar quando o problema é novo.",
+      "I use AI every day as a real tool — to draft and sharpen copy, generate product imagery, and move fast on code. I ship, test on mobile, and iterate instead of waiting for things to be perfect.",
   },
   {
-    titulo: "De onde vem a iniciativa",
+    titulo: "Where the initiative comes from",
     texto:
-      "Em 2024 vendi doces por conta própria — abordagem direta, sem rede de apoio, sem salário fixo. Pode parecer simples, mas foi onde confirmei que consigo sair do lugar quando preciso, sem esperar alguém mandar.",
+      "In 2024 I sold candy on my own — direct approach, no safety net, no fixed salary. Simple, but it is where I confirmed I can get moving on my own, without waiting to be told.",
   },
   {
-    titulo: "Agora",
+    titulo: "Now",
     texto:
-      "Estou no 2º ano de Ciência da Computação, construindo projetos reais e montando meu portfólio técnico. Quero crescer rápido, aprender com quem já fez e contribuir com times que estão construindo algo que importa.",
+      "I build high-converting pages and AI creatives, run the automation around them, and I am going deeper into structured, legit e-commerce. I am in my 2nd year of Computer Science and I want to grow fast with a team building something that matters.",
   },
 ]
 
@@ -40,13 +40,13 @@ export default function SobrePage() {
 
       <section className="mx-auto max-w-6xl flex-1 px-6 py-20 sm:py-28">
         <SectionTitle
-          label="Sobre"
-          title="Quem é Marcelo Fuhr"
-          description="19 anos, Campo Grande/MS. Comecei cedo, errei bastante e aprendi na prática. Estou em construção — e é exatamente isso que me move."
+          label="About"
+          title="Who is Marcelo Fuhr"
+          description="19, Campo Grande/MS — available remote. Advanced English. I learned by doing, shipped real things, and I am here to build pages that convert."
         />
 
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.3fr_0.7fr]">
-          {/* Blocos de personalidade */}
+          {/* Personality blocks */}
           <div className="space-y-4">
             {blocos.map((bloco) => (
               <div
@@ -66,10 +66,10 @@ export default function SobrePage() {
           {/* Stack */}
           <aside className="rounded-3xl border border-border bg-card/60 p-6 shadow-glow sm:p-8 h-fit lg:sticky lg:top-24">
             <h3 className="text-base font-semibold text-foreground">
-              Tecnologias
+              What I work with
             </h3>
             <p className="mt-1 text-xs text-muted-foreground">
-              Stack que uso nos projetos
+              Tools I use day to day
             </p>
 
             <div className="mt-5 space-y-4">

@@ -4,13 +4,12 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navItems = [
-  { label: "Início", href: "/" },
-  { label: "Sobre", href: "/sobre" },
-  { label: "Projetos", href: "/projetos" },
-  { label: "Currículo", href: "/curriculo" },
-  { label: "Certificados", href: "/certificados" },
-  { label: "Experiência", href: "/experiencia" },
-  { label: "Contato", href: "/contato" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/sobre" },
+  { label: "Projects", href: "/projetos" },
+  { label: "Experience", href: "/experiencia" },
+  { label: "Resume", href: "/curriculo" },
+  { label: "Contact", href: "/contato" },
 ];
 
 export function Navbar() {
@@ -29,11 +28,11 @@ export function Navbar() {
             <p className="font-display text-sm font-semibold text-white">
               Marcelo Fuhr
             </p>
-            <p className="text-xs text-slate-400">Portfólio profissional</p>
+            <p className="text-xs text-slate-400">Conversion &amp; AI builder</p>
           </div>
         </Link>
 
-        {/* Links — só no desktop */}
+        {/* Links — desktop only */}
         <nav className="hidden items-center gap-1 lg:flex">
           {navItems.map((item) => (
             <Link
@@ -46,9 +45,9 @@ export function Navbar() {
           ))}
         </nav>
 
-        {/* Lado direito */}
+        {/* Right side */}
         <div className="flex items-center gap-3">
-          {/* Botão WhatsApp — só no desktop */}
+          {/* WhatsApp button — desktop only */}
           <Link
             href="https://wa.me/5567991369906"
             target="_blank"
@@ -57,11 +56,11 @@ export function Navbar() {
             WhatsApp
           </Link>
 
-          {/* Botão hambúrguer — só no mobile */}
+          {/* Hamburger button — mobile only */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
             className="flex lg:hidden flex-col justify-center items-center w-9 h-9 gap-1.5"
-            aria-label="Abrir menu"
+            aria-label="Open menu"
           >
             <span
               className={`block h-0.5 w-6 bg-slate-300 transition-all duration-300 ${
@@ -82,7 +81,7 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Menu mobile — aparece abaixo da navbar */}
+      {/* Mobile menu — appears below the navbar */}
       {menuOpen && (
         <div className="lg:hidden border-t border-white/10 bg-slate-950/95 px-6 py-4 flex flex-col gap-1">
           {navItems.map((item) => (

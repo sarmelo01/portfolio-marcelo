@@ -11,37 +11,37 @@ export default function ExperienciaPage() {
 
       <section className="mx-auto max-w-6xl px-6 py-20 sm:py-28">
         <SectionTitle
-          label="Experiência"
-          title="Trajetória profissional"
-          description="Passei por atendimento, suporte técnico e Customer Success antes de focar em desenvolvimento. Essa bagagem é parte do que me diferencia."
+          label="Experience"
+          title="Where I've been"
+          description="I came up through sales, support and Customer Success before focusing on conversion and AI. That background is part of what sets me apart — I think about the customer, not just the page."
         />
 
         <div className="mt-12 space-y-6">
           {experiences.map((experience) => {
-            const isProjeto = experience.type === "Projetos e evolução técnica"
-            const isEmpreendedor = experience.type === "Experiência empreendedora"
+            const isConversion = experience.type === "Conversion & AI"
+            const isEntrepreneurial = experience.type === "Entrepreneurial"
 
-            const borderClass = isProjeto
+            const borderClass = isConversion
               ? "border-indigo-400/20 bg-indigo-500/5"
-              : isEmpreendedor
+              : isEntrepreneurial
               ? "border-amber-400/20 bg-amber-500/5"
               : "border-border bg-card/60"
 
-            const labelClass = isProjeto
+            const labelClass = isConversion
               ? "text-indigo-300"
-              : isEmpreendedor
+              : isEntrepreneurial
               ? "text-amber-300"
               : "text-primary"
 
-            const badgeClass = isProjeto
+            const badgeClass = isConversion
               ? "border-indigo-400/20 bg-indigo-500/10 text-indigo-200"
-              : isEmpreendedor
+              : isEntrepreneurial
               ? "border-amber-400/20 bg-amber-500/10 text-amber-200"
               : "border-primary/20 bg-primary/10 text-primary"
 
-            const dotClass = isProjeto
+            const dotClass = isConversion
               ? "bg-indigo-400"
-              : isEmpreendedor
+              : isEntrepreneurial
               ? "bg-amber-400"
               : "bg-primary"
 

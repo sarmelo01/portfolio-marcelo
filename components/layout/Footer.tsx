@@ -5,7 +5,7 @@ export function Footer() {
     <footer className="border-t border-white/10 bg-slate-950/60">
       <div className="container-page flex flex-col gap-4 py-8 text-sm text-slate-400 md:flex-row md:items-center md:justify-between">
         <p>
-          © {new Date().getFullYear()} Marcelo Fuhr. Portfólio profissional.
+          © {new Date().getFullYear()} Marcelo Fuhr. Conversion &amp; AI builder.
         </p>
 
         <div className="flex flex-wrap gap-4">
@@ -13,7 +13,7 @@ export function Footer() {
             href="mailto:marcelofuhr.2023@gmail.com"
             className="transition hover:text-white"
           >
-            E-mail
+            Email
           </Link>
 
           <Link
